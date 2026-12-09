@@ -1,0 +1,32 @@
+version: 0.1.0
+type: plugin
+author: gridpin
+name: gridpin
+label:
+  en_US: GridPin
+description:
+  en_US: Geocoding with a GridPin server you run yourself, one data file per country. Address to point and point to address, no API key.
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/gridpin.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+tags:
+  - search
+  - travel
+privacy: PRIVACY.md
+repo: https://github.com/gridpin/dify-plugin-gridpin
+created_at: "2026-12-09T12:00:00Z"

@@ -1,0 +1,31 @@
+identity:
+  name: reverse_geocode
+  author: gridpin
+  label:
+    en_US: Address of a point
+description:
+  human:
+    en_US: Find the nearest address to a latitude and longitude.
+  llm: Find the nearest street address to a point given as latitude and longitude in decimal degrees. Works only for the countries the GridPin server has data for.
+parameters:
+  - name: latitude
+    type: number
+    required: true
+    form: llm
+    label:
+      en_US: Latitude
+    human_description:
+      en_US: Latitude in decimal degrees, -90 to 90
+    llm_description: Latitude in decimal degrees, from -90 to 90.
+  - name: longitude
+    type: number
+    required: true
+    form: llm
+    label:
+      en_US: Longitude
+    human_description:
+      en_US: Longitude in decimal degrees, -180 to 180
+    llm_description: Longitude in decimal degrees, from -180 to 180.
+extra:
+  python:
+    source: tools/reverse_geocode.py

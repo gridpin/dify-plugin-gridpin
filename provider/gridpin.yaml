@@ -1,0 +1,28 @@
+identity:
+  author: gridpin
+  name: gridpin
+  label:
+    en_US: GridPin
+  description:
+    en_US: Geocoding with a GridPin server you run yourself. Only the countries it has a data file for get answers.
+  icon: icon.svg
+  tags:
+    - search
+    - travel
+credentials_for_provider:
+  server_url:
+    type: text-input
+    required: true
+    label:
+      en_US: GridPin server URL
+    placeholder:
+      en_US: http://gridpin:8080
+    help:
+      en_US: Base address of your GridPin server (gridpin serve), reachable from the Dify plugin runtime.
+    url: https://github.com/gridpin/dify-plugin-gridpin#start-a-server
+tools:
+  - tools/geocode.yaml
+  - tools/reverse_geocode.yaml
+extra:
+  python:
+    source: provider/gridpin.py

@@ -1,0 +1,22 @@
+identity:
+  name: geocode
+  author: gridpin
+  label:
+    en_US: Geocode an address
+description:
+  human:
+    en_US: Find the point (latitude, longitude) and the matched address for a street address.
+  llm: Find the latitude and longitude of a street address. Returns the matched street, house number, postcode, place, region and how precise the point is. Works only for the countries the GridPin server has data for.
+parameters:
+  - name: address
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Address
+    human_description:
+      en_US: The address to look up, for example "Terazije 26, Beograd"
+    llm_description: The full street address to look up, including the house number and the town.
+extra:
+  python:
+    source: tools/geocode.py
